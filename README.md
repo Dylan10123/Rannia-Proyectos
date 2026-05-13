@@ -6,7 +6,7 @@ Web corporativa de captación de leads para **Rannia Proyectos Modulares**, empr
 
 Landing page diseñada para presentar los proyectos realizados, transmitir los valores de la empresa y convertir visitas en contactos cualificados. Incluye galería de proyectos con modal interactivo, formulario de contacto con validación y notificaciones por email, y página de política de privacidad.
 
-## Stack tecnológico
+## Stack
 
 - **Framework:** Next.js (App Router) + React + TypeScript
 - **Estilos:** Tailwind CSS v4 — tokens definidos en `globals.css` con `@theme {}`
