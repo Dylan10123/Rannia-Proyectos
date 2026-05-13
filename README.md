@@ -42,6 +42,6 @@ supabase/
     └── 001_create_leads_table.sql
 ```
 
-## Colores de marca
+## Colores de la marca
 
 ![Paleta de colores corporativos](public/paleta.png)
