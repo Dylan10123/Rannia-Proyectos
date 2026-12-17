@@ -264,7 +264,7 @@ export async function POST(request: Request) {
               <div style="background: #fdfcf5; border-left: 4px solid #9f804f; border-radius: 0 10px 10px 0; padding: 16px 20px; margin-bottom: 28px;">
                 <p style="font-size: 14px; color: #43473e; margin: 0; line-height: 1.6;">
                   Mientras tanto, si tienes alguna duda urgente puedes escribirnos directamente
-                  respondiendo a este correo o llamarnos por teléfono.
+                  al correo rannia.proyectos@gmail.com o llamarnos al número +34 654 542 920.
                 </p>
               </div>
 
